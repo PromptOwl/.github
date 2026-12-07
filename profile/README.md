@@ -10,7 +10,7 @@
   <a href="https://github.com/PromptOwl/ContextNest">ContextNest (open source)</a> ·
   <a href="https://github.com/PromptOwl/context-nest-spec">Open Spec</a> ·
   <a href="https://promptowl.ai/download/">Download</a> ·
-  <a href="https://discord.gg/ZM6GXeq3v">Discord</a>
+  <a href="https://discord.gg/NQgWBZnEVj">Discord</a>
 </p>
 
 ---
@@ -123,7 +123,7 @@ We want every AI tool, editor, and platform to speak the same context language. 
 
 | | |
 |---|---|
-| Community chat | [Discord](https://discord.gg/ZM6GXeq3v) |
+| Community chat | [Discord](https://discord.gg/NQgWBZnEVj) |
 | Email | [hoot@promptowl.ai](mailto:hoot@promptowl.ai) |
 | Docs | [docs.promptowl.ai](https://docs.promptowl.ai) |
 | Machine-readable summary | [promptowl.ai/llms.txt](https://promptowl.ai/llms.txt) · [context graph](https://promptowl.ai/context.yaml) |
